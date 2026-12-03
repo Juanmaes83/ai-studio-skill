@@ -6,7 +6,8 @@
     "name": "Scrolltide",
     "url": "https://www.scrolltide.co"
   },
-  "homepage": "https://www.scrolltide.co/?utm_source=github&utm_medium=plugin&utm_campaign=ai-studio",
+  "homepage": "https://github.com/scrolltide/ai-studio-skill",
+  "repository": "https://github.com/scrolltide/ai-studio-skill",
   "license": "MIT",
   "keywords": ["website", "landing page", "scroll animation", "scrollytelling", "parallax", "frame sequence", "lenis"]
 }

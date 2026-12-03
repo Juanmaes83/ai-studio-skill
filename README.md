@@ -47,7 +47,9 @@ ready for Lovable, Bolt, v0, Cursor or Windsurf.
 /plugin install ai-studio@scrolltide
 ```
 
-**Claude Code, by hand.** Copy `plugins/ai-studio/skills/scrolltide-ai-studio` into
+Added another Scrolltide skill already? Skip the first line: every Scrolltide skill shares one marketplace.
+
+**Claude Code, by hand.** Copy `skills/scrolltide-ai-studio` into
 `~/.claude/skills/` (every project) or `.claude/skills/` (one project).
 
 **Claude.ai and the desktop app.** Download
@@ -82,6 +84,15 @@ npm i -D playwright && npx playwright install chromium
 | Glacier | Exhibition-poster hero with a glass dock | [scrolltide.co/templates/glacier](https://www.scrolltide.co/templates/glacier?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Drop a Line | WebGL mesh-gradient contact footer | [scrolltide.co/sections](https://www.scrolltide.co/sections?utm_source=github&utm_medium=readme&utm_campaign=ai-studio#s-drop-a-line) |
 
+## Other free Scrolltide skills
+
+| Skill | For |
+|---|---|
+| [Components](https://github.com/scrolltide/components-skill) | Interactive components that feel physical |
+| [Shaders](https://github.com/scrolltide/shaders-skill) | Animated WebGL backgrounds as single-file React components |
+| [Sections](https://github.com/scrolltide/sections-skill) | Footers, pricing and other sections that drop into any site |
+| [UI](https://github.com/scrolltide/ui-skill) | Dashboards and app screens with data that adds up |
+
 ## More builds
 
 These nine are the free shelf of the [Scrolltide library](https://www.scrolltide.co/?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=more),
@@ -89,6 +100,15 @@ which has 370+ templates, sections, components, UI screens and shaders written t
 Yearly and Lifetime plans, the [Scrolltide MCP](https://www.scrolltide.co/mcp?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=more)
 lets Claude search the whole library and pull a build straight into your project; this skill uses it
 automatically when it's connected.
+
+## Maintaining
+
+```
+node tools/check.mjs && node tools/pack.mjs   # checks the repo, then writes dist/scrolltide-ai-studio.zip
+```
+
+The free builds are synced from the Scrolltide library by Scrolltide's own tooling and verified
+against `tools/library.lock.json` by `tools/check.mjs`.
 
 ## Licence
 
